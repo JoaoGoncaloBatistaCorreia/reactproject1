@@ -1,0 +1,40 @@
+.app-light {
+  background-color: #f8f9fa;
+  color: #212529;
+  min-height: 100vh;
+}
+
+.app-dark {
+  background-color: #212529;
+  color: #f8f9fa;
+  min-height: 100vh;
+}
+
+.app-light .left-menu .footer,
+.app-light .main-area {
+  background-color: #ffffff;
+  color: #212529;
+}
+
+.app-dark .left-menu .footer,
+.app-dark .main-area {
+  background-color: #343a40;
+  color: #f8f9fa;
+}
+
+.app-dark input,
+.app-dark textarea {
+  background-color: #495057;
+  color: #ffffff;
+  border-color: #6c757d;
+}
+
+.app-dark input::placeholder,
+.app-dark textarea::placeholder {
+  color: #ced4da;
+}
+
+.app-dark .card {
+  background-color: #343a40;
+  color: #f8f9fa;
+}
